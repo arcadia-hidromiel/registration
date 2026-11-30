@@ -1,0 +1,89 @@
+.modal-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 18px 48px 14px;
+  border-bottom: 1px solid var(--gray-100);
+  background: #FAFCFF;
+}
+
+.modal-stepper::before {
+  content: '';
+  position: absolute;
+  top: 30px;
+  left: 88px;
+  right: 88px;
+  height: 2px;
+  background: var(--gray-200);
+  z-index: 1;
+}
+
+.m-step {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: #FAFCFF;
+  padding: 0 12px;
+}
+
+.m-step-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--gray-300);
+  background: #FFFFFF;
+  color: var(--gray-500);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.m-step.active .m-step-dot {
+  border-color: var(--amex-deep-blue);
+  background: var(--amex-deep-blue);
+  color: #FFFFFF;
+}
+
+.m-step.done .m-step-dot {
+  border-color: #007A53;
+  background: #007A53;
+  color: #FFFFFF;
+}
+
+.m-step-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gray-500);
+  text-align: center;
+}
+
+.m-step.active .m-step-label {
+  color: var(--amex-deep-blue);
+  font-weight: 700;
+}
+
+.m-step.done .m-step-label {
+  color: #007A53;
+}
+
+@media (max-width: 640px) {
+  .modal-stepper {
+    padding: 14px 12px;
+  }
+  .modal-stepper::before {
+    left: 36px;
+    right: 36px;
+  }
+  .m-step {
+    padding: 0 4px;
+  }
+  .m-step-label {
+    font-size: 10.5px;
+  }
+}

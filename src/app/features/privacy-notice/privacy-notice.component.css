@@ -1,0 +1,43 @@
+.privacy-box-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--amex-deep-blue);
+  margin-bottom: -8px;
+  text-align: center;
+}
+
+.privacy-card-box {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  min-height: 200px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.privacy-statement {
+  max-width: 580px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--gray-700);
+}
+
+.privacy-external-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  color: var(--amex-blue);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.15s ease;
+}
+
+.privacy-external-link:hover {
+  color: var(--amex-deep-blue);
+}

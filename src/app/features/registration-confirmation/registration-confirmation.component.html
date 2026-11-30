@@ -1,0 +1,78 @@
+<main class="cards-main">
+  <div class="flow-screen-wrapper">
+    <div class="cards-page-header">
+      <div>
+        <h1 id="pageTitle">Registro de Usuario</h1>
+        <p id="pageSubtitle">Revisa los datos capturados antes de confirmar tu registro en el Portal de Pagos.</p>
+      </div>
+    </div>
+
+    <section class="flow-screen-card" aria-labelledby="pageTitle">
+      <app-registration-stepper [currentStep]="4" />
+
+      <div class="flow-screen-body">
+        <div class="confirm-official-wrap">
+
+          <!-- Bloque Resumen (idéntico a diseno_amex_alta_tarjeta_confirmacion.html) -->
+          <div class="confirm-section-box">
+            <div class="confirm-card-header">
+              <span class="confirm-card-header-title">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                Datos del Usuario
+              </span>
+              <span class="card-product-tag">
+                {{ registrationState.data().personType === 'moral' ? 'Persona Moral' : 'Persona Física' }}
+              </span>
+            </div>
+
+            <div class="confirm-fields-grid">
+              @if (registrationState.data().personType === 'moral') {
+                <div class="cf-field-tile full-row">
+                  <span class="cf-tile-label">Razón Social</span>
+                  <span class="cf-tile-val">{{ registrationState.data().companyName }}</span>
+                </div>
+              }
+
+              <div class="cf-field-tile full-row">
+                <span class="cf-tile-label">Nombre</span>
+                <span class="cf-tile-val">{{ registrationState.fullName() }}</span>
+              </div>
+
+              <div class="cf-field-tile">
+                <span class="cf-tile-label">Teléfono</span>
+                <span class="cf-tile-val mono">{{ registrationState.data().phone || '5659847176' }}</span>
+              </div>
+
+              <div class="cf-field-tile">
+                <span class="cf-tile-label">Correo</span>
+                <span class="cf-tile-val">{{ registrationState.data().email }}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aviso Oficial (idéntico a confirm-notice-box de cards.css) -->
+          <div class="confirm-notice-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <div>
+              <strong>Estimado Tarjetahabiente:</strong>
+              <span>Antes de continuar, por favor verifica que la información esté correcta. Al dar clic en <strong>Registrar</strong> se iniciará con el proceso de registro en el <strong>Portal de Pagos</strong>.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="flow-screen-footer">
+        <button type="button" class="btn-amex-secondary" (click)="onEdit()">Corregir</button>
+        <button type="button" class="btn-amex-primary" (click)="onRegister()">Registrar</button>
+      </div>
+    </section>
+  </div>
+</main>

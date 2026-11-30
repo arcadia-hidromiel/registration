@@ -1,0 +1,102 @@
+<main class="cards-main">
+  <div class="flow-screen-wrapper">
+    <div class="cards-page-header">
+      <div>
+        <h1 id="pageTitle">Registro de Usuario</h1>
+        <p id="pageSubtitle">Lee y acepta los Términos y Condiciones del Contrato de Licencia para continuar.</p>
+      </div>
+    </div>
+
+    <section class="flow-screen-card" aria-labelledby="pageTitle">
+      <app-registration-stepper [currentStep]="1" />
+
+      <div class="flow-screen-body">
+        <span class="legal-box-label">Términos y Condiciones</span>
+
+        <div
+          class="legal-scroll-box no-copy"
+          (copy)="blockClipboard($event)"
+          (cut)="blockClipboard($event)"
+          (contextmenu)="blockClipboard($event)"
+          (selectstart)="blockClipboard($event)">
+          <p class="legal-doc-lead">Aplicación de American Express Company (México), S.A. de C.V.</p>
+
+          <p class="legal-doc-lead">CONTRATO DE LICENCIA ("Contrato de Licencia")</p>
+
+          <p><strong>Última Modificación:</strong></p>
+
+          <p>POR FAVOR LEA CON CUIDADO LOS TÉRMINOS Y CONDICIONES DEL PRESENTE CONTRATO DE LICENCIA ANTES DE USAR LA APLICACIÓN DE AMERICAN EXPRESS COMPANY (MÉXICO), S.A. DE C.V. (EN LO SUCESIVO, AMERICAN EXPRESS) DENOMINADA PAYMENTS PORTAL (EN LO SUCESIVO, LA APLICACIÓN). LO ANTERIOR, DEBIDO A QUE AL USAR LA APLICACIÓN, USTED HABRÁ MANIFESTADO SU ACEPTACIÓN A LOS TÉRMINOS Y CONDICIONES QUE A CONTINUACIÓN SE DESCRIBEN.</p>
+
+          <p>AMERICAN EXPRESS  LE PROPORCIONARÁ ÚNICAMENTE A USTED LA APLICACIÓN CONFORME A LOS TÉRMINOS Y CONDICIONES DEL PRESENTE CONTRATO DE LICENCIA. SI USTED NO ESTÁ DE ACUERDO CON LOS MISMOS, USTED, NO ESTÁ AUTORIZADO A CONSERVAR O USAR LA APLICACIÓN Y DEBERÁ ELIMINAR LA MISMA.</p>
+
+          <p>1.  Servicios. La Aplicación puede habilitar el acceso y el uso de los servicios de American Express y/o de terceros y de páginas de Internet (en conjunto e individualmente, los "Servicios"). Tanto el acceso así como el uso de los Servicios, podrían requerir acceso a Internet y que usted se obligue conforme a términos y condiciones adicionales de terceros proveedores. Para que Usted pueda utilizar la Aplicación, Usted deberá crear una cuenta y registrarse en la Aplicación. Con la Aplicación Usted podrá realizar pagos a Establecimientos que acepten las Tarjetas American Express en México (?Establecimientos Afiliados?).</p>
+
+          <p>2.  Otorgamiento y Alcance de la Licencia. American Express le otorga, bajo el presente Contrato de Licencia, una licencia gratuita, no transferible para usar la Aplicación en la Página de Internet  https://paymentsportal.americanexpress.com) o en cualquier dispositivo móvil, que sea de su propiedad o que Usted controle y que lo permitan los términos y condiciones aplicables al uso de su dispositivo y el Contrato de Licencia.</p>
+
+          <p>Dicha licencia no le permite usar la Aplicación en cualquier dispositivo que no sea de su propiedad o que Usted no controle (o para el cual Usted no tiene autorización para instalar o correr la Aplicación, así como cuando lo prohíban las políticas de seguridad aplicables), y solo podrá haber una sesión activa por Usuario de la Aplicación, al mismo tiempo. Usted no puede rentar, arrendar, prestar, vender, redistribuir o sublicenciar la Aplicación. Usted no puede copiar, descompilar, realizar ingeniería inversa, desmontar, hacer el intento de derivar el código fuente, modificar o crear trabajos derivados de la Aplicación, actualizaciones o de cualquier parte de la misma (excepto según y únicamente en la medida en que la ley aplicable prohíba la restricción anterior o en la medida que lo permitan los términos de la licencia que rigen el uso de cualquier componente de código abierto incluido con la Aplicación).  Cualquier intento de hacerlo es una violación a los derechos de American Express y de sus licenciantes. Si usted infringe esta restricción, usted pudiera estar sujeto a proceso penal y a pago de daños y perjuicios. Los términos de la licencia otorgada en el presente Contrato de Licencia regirán a las actualizaciones proporcionadas por American Express para reemplazar y/o complementar la Aplicación, a menos que dicha actualización esté acompañada de una licencia por separado en cuyo caso regirán los términos de esa licencia. LA APLICACIÓN SE OBTIENE MEDIANTE LICENCIA, NO SE VENDE, ES ÚNICAMENTE PARA SU USO CONFORME A LOS TÉRMINOS Y CONDICIONES DEL CONTRATO DE LICENCIA. AMERICAN EXPRESS SE RESERVA TODOS LOS DERECHOS QUE NO SE LE HAYAN OTORGADO A USTED EXPRESAMENTE.</p>
+
+          <p>3.  Costo. Derivado que Usted podrá hacer pagos a diferentes Establecimientos Afiliados por American Express en México utilizando Las Tarjetas American Express, Usted acepta que la empresa Altavista Software S. de R.L. de C.V. (?Altavista Software?), podrá hacerle a Usted el cobro de una cuota o porcentaje por uso de la Aplicación y que se le dará a conocer previamente con 30 (treinta) días naturales de anticipación, a través de la Aplicación y/o en su caso, será notificado a través de los presentes Términos y Condiciones del Contrato de Licencia, en el entendido de que el uso de la Aplicación una vez que entre en vigor dicha cuota (en lo sucesivo, la ?Comisión?), se entenderá como la aceptación y consentimiento expreso del cobro de dicha Comisión por parte de Usted.</p>
+
+          <p>En caso de que Usted llegare a requerir una factura por la Comisión que llegue a pagar de acuerdo a lo señalado en el párrafo inmediato anterior, Usted deberá ingresar a www.americanexpress.com.mx/paymentsportal con el fin de  descargarla. Cabe mencionar que dicha factura será emitida por Altavista Sotware como prestador del servicio.</p>
+
+          <p>4.  Cambios al presente Contrato de Licencia.  American Express se reserva el derecho a modificar en cualquier momento el presente Contrato de Licencia y los Términos y Condiciones que le son aplicables, sin necesidad de notificarle. Al realizar la modificación, American Express actualizará la fecha que se indica después de "Última Modificación" al inicio del presente documento. Cualquier modificación al presente Contrato de Licencia  sólo afectará sus y nuestros respectivos derechos y obligaciones a partir de la fecha de la ?Última Modificación? y de ahí en adelante.  Si Usted no está de acuerdo con los términos modificados, Usted debe de cesar de inmediato el uso de la Aplicación y dar de baja la misma. El uso continuo por parte de Usted de la Aplicación constituye su acuerdo continuo a los términos y condiciones del presente instrumento.</p>
+
+          <p>5.  Consentimiento para Usar la Información Técnica. Usted está de acuerdo en que American Express puede reunir y usar información técnica e información relacionada, incluyendo pero sin limitar información técnica sobre su dispositivo, sistema y programa de computación [software] de la Aplicación, y componentes periféricos, que se recopilan periódicamente para facilitar la provisión de actualizaciones del programa de computación [software], soporte técnico, para el procesamiento de pagos de los Establecimientos Afiliados y otros servicios para Usted (si hubiera) relacionados con la Aplicación. American Express puede usar esta información, para mejorar sus productos o para proporcionarle a Usted servicios o tecnologías en los términos y alcances previstos en su Política de Privacidad.  La recopilación y uso de sus datos personales que haga American Express están sujetas a la Declaración de Privacidad.  Para más detalles, por favor consulte nuestra Política de Privacidad en http://www.americanexpress.com.mx/privacidad.</p>
+
+          <p>6.  Condiciones para Pago de Servicios. Para el pago de servicios con Las Tarjetas American Express a los Establecimientos Afiliados a través de la Aplicación, Usted puede tener acceso a través de https://paymentsportal.americanexpress.com; en dicho Sitio Web se encontrará un catálogo de los Establecimientos Afiliados cuyos servicios pueden ser pagados a través de la Aplicación con Las Tarjetas American Express. Lo anterior, lo podrá hacer Usted siempre y cuando se haya registrado. Asimismo, Usted deberá registrar su número de Tarjeta American Express.</p>
+
+          <p>American Express, a través de Accertify, Inc., pone a su disposición tecnología de punta en el ramo de prevención de fraudes, capaz de detectar posible operaciones fraudulentas, razón por la cual American Express se reserva el derecho de solicitarle información adicional, confirmaciones y documentos, incluso después de haber realizado una o varias transacciones a través de la Aplicación, con el único propósito de confirmar que Usted haya realizado el pago de los servicios que desean pagarse a través de la Aplicación.  Accertify, Inc. es una empresa subsidiaria de American Express, líder en prevención de fraudes, gestión de contra-cargos y pagos para diversas industrias alrededor del mundo. La gama de productos y servicios que ofrece Accertify, Inc. proporcionan un portafolio de soluciones de comercio electrónico que ayuda a que las empresas hagan crecer su negocio al minimizar los riesgos de fraude y sus costos, simplificar los procesos de negocio e incrementar el margen de ganancias. Para más información sobre Accertify, Inc., por favor visite http://www.accertify.com/.</p>
+
+          <p>7.  Acceso y Suministro de los Servicios</p>
+
+          <p>Usted acepta que no es responsabilidad de American Express la calidad del servicio ni el suministro y/o el otorgamiento de acceso a los servicios que se pagan a través de la Aplicación. La Aplicación solo es un medio por el cual se podrá pagar con las Tarjetas American Express en los Establecimientos Afiliados, los servicios que estos prestan.</p>
+
+          <p>Usted reconoce y acepta que los Establecimientos Afiliados serán responsables de generar y emitir cierta información referente a los servicios que Usted les pagará con las Tarjetas American Express por los servicios que aquéllos le prestan a Usted, por lo que American Express no asume ninguna responsabilidad con respecto a lo anterior, y Usted deberá validar con el Establecimiento Afiliado la forma y términos en que le será proporcionada dicha información.</p>
+
+          <p>American Express se reserva el derecho de suspender o rechazar cualquier pago de servicio cuando la información del perfil de su cuenta no está completa en cualquiera de sus campos obligatorios.</p>
+
+          <p>En caso de que Usted tenga alguna duda relacionada con las transacciones que se realizan a través los servicios de la Aplicación deberán ser dirigidas a portaldepagos@aexp.com de forma escrita.</p>
+
+          <p>8.  Contratación de Servicios a través de la Aplicación</p>
+
+          <p>La Aplicación sirve y fue diseñada exclusivamente para el pago de servicios previamente contratados por Usted de forma directa con el Establecimiento Afiliado. Usted no podrá contratar nuevos servicios ni realizar pagos de servicios que no haya contratado previamente y/o que no se encuentren dentro del catálogo de Establecimientos de la Aplicación.</p>
+
+          <p>9.  Terminación. La licencia que se otorga conforme al presente Contrato de Licencia continuará vigente hasta que Usted o American Express decidan terminarlo. Los derechos que se le otorgan conforme al presente Contrato de Licencia terminarán automáticamente sin ningún aviso ni responsabilidad por parte de American Express si Usted incumple cualquier término o términos del presente Contrato de Licencia. A la terminación de la Licencia, Usted debe cesar todo uso de la Aplicación.</p>
+
+          <p>10. Materiales Censurables. Usted entiende que al acceder y/o usar cualquiera de los Servicios, Usted puede encontrar algún contenido que pudiera considerarse ofensivo, indecente o censurable; contenido que pudiera o no identificarse como lenguaje explícito, y que los resultados de cualquier búsqueda o al entrar a un URL en particular pudiera generar automáticamente e involuntariamente enlaces o referencias a material censurable. No obstante, Usted está de acuerdo en que accede y/o usa los Servicios a su propio riesgo y que American Express no tendrá ninguna responsabilidad ante Usted por el contenido que podría considerarse ofensivo, indecente o censurable.</p>
+
+          <p>11. Materiales de Terceros. Ciertos Servicios pudieran mostrar, incluir o poner a su disposición contenidos, datos, información, aplicaciones o materiales de terceros (?Materiales de Terceros?) o  proporcionar enlaces a ciertas páginas de Internet de Terceros. Usted acepta y acuerda que American Express no tiene la responsabilidad de examinar o evaluar el contenido, exactitud,  integridad, puntualidad, validez, cumplimiento con derechos de autor, legalidad, decencia, calidad y cualquier otro aspecto de dichos Materiales de Terceros o sitios de Internet. American Express no garantiza, no respalda, no asume y no tendrá ninguna responsabilidad ante Usted o ante cualquier otra persona por los Servicios, los Materiales de Terceros o sitios de Internet, o por cualesquiera otros materiales, productos, o servicios de terceros. Los Materiales de Terceros y los enlaces a otros sitios de Internet se proporcionan solamente para su conveniencia.</p>
+
+          <p>12. Propiedad Intelectual. El diseño, las marcas y logos mostrados en la Aplicación así como todo el contenido e información que se encuentra en la misma, es propiedad de American Express por lo que Usted está de acuerdo en que no puede utilizar los mismos.</p>
+
+          <p>Todos los sitios web denominados como Payments Portal powered by American Express son propiedad y están operados por American Express y/o alguna de las empresas afiliadas a American Express. Estos sitios web están protegidos tanto por leyes mexicanas como por tratados internacionales formalizados en México. Todos los derechos reservados. Los derechos de propiedad intelectual relacionados con el contenido y el software utilizado son propiedad de o están licenciados por American Express.</p>
+
+          <p>13. Modificación, Suspensión y Discontinuación.  American Express, y sus licenciantes, se reservan el derecho de cambiar, actualizar, complementar, o modificar la Aplicación y sus características.</p>
+
+          <p>14. Envíos de ofertas y promociones. Usted está de acuerdo que American Express podrá llegar a enviarle ofertas y promociones,</p>
+
+          <p>15. SIN GARANTÍA. American Express no será responsable de la interrupción de la Aplicación o de la funcionalidad de la misma. Operador de Red de telecomunicaciones. El uso y acceso a la Aplicación se puede dar con varios operadores de redes de telefonía móvil.</p>
+
+          <p>16. Limitación de Responsabilidad. EN LA MEDIDA QUE NO LO PROHÍBA LA LEY, EN NINGÚN CASO AMERICAN EXPRESS, SUS SUBSIDIARIAS DIRECTAS O INDIRECTAS, AFILIADAS, AGENTES, EMPLEADOS O REPRESENTANTES SERÁN RESPONSABLES POR MUERTE, LESIONES O DAÑOS PERSONALES, DAÑOS A PROPIEDADES O DAÑOS Y PERJUICIOS INCIDENTALES, ESPECIALES, INDIRECTOS, PUNITIVOS, INCLUYENDO SIN LIMITACIÓN DAÑOS POR PÉRDIDA DE UTILIDADES O GANANCIAS, PÉRDIDA O DAÑO A LA INFORMACIÓN, INTERRUPCIÓN DE LOS NEGOCIOS O CUALESQUIERA OTROS DAÑOS COMERCIALES O FINANCIEROS, PÉRDIDA DE INGRESOS U OTRAS PÉRDIDAS DE CUALQUIER ESPECIE, QUE SURJAN DE O PROVENGAN DEL PRESENTE CONTRATO DE LICENCIA PARA O RELACIONADOS DE ALGUNA MANERA CON EL USO O IMPOSIBILIDAD DE USAR LA APLICACIÓN O LOS SERVICIOS DE AMERICAN EXPRESS, DE CUALQUIER FORMA QUE SE HAYAN CAUSADO.</p>
+
+          <p>Usted será responsable del resguardo y confidencialidad de su usuario y contraseña que genere para uso de la Aplicación, por lo que American Express se deslinda de cualquier mal uso que se dé a los mismos incluyendo cualquier daño y/o perjuicio que se cause a Usted derivado de lo anterior.</p>
+
+          <p>Cualquier mal uso y/o uso negligente de la Aplicación, que puedan derivar en errores, daño o menoscabo para Usted (por ejemplo cargos duplicados), cuando esto sea procedente, Usted deberá seguir el procedimiento de aclaraciones y/o disputas que para tales efectos se contemple dentro del contrato de adhesión que ampara el uso de la Tarjeta American Express con la cual Usted realizó su pago  a través de la aplicación.</p>
+
+          <p>17. Indemnización. Usted indemnizará y sacará en paz y a salvo a American Express, sus licenciantes, patrocinadores, agencias y sus oficinas principales, subsidiarias, afiliadas, ejecutivos, empleados y proveedores, de cualquier reclamación o demanda, incluyendo honorarios legales razonables, presentada por un tercero debido a o surgida del uso por parte de Usted de la Aplicación o cualquier Servicio de American Express, cualquier violación a los términos y condiciones estipuladas en el Contrato de Licencia, por usted, u otros usuarios del Servicio que usen su ID de acceso o acreditaciones.  Usted deberá hacer su mejor esfuerzo para cooperar con nosotros en la defensa de cualquier reclamación. Nos reservamos el derecho, a nuestro propio costo, de emplear asesoría legal por separado y asumir la defensa exclusiva y control de cualquier asunto sujeto a indemnización por parte de Usted.</p>
+
+          <p>18. Uso Legal.  Usted no puede usar o de otra manera exportar o reexportar la Aplicación excepto según lo autoricen las leyes mexicanas. También, Usted se obliga a no usar la Aplicación para algún fin prohibido por las leyes mexicanas.</p>
+
+          <p>19. Ley Aplicable, Jurisdicción.  El Contrato de Licencia y el uso de la Aplicación y los Servicios de American Express se rigen, interpretan y se ejecutan de acuerdo con las leyes de la Ciudad de México. Asimismo para cualquier asunto relacionado con la Aplicación, las partes se someten expresamente a la jurisdicción de los tribunales competentes de la Ciudad de México, renunciando a ejercer en este acto a cualquier fuero que pudiere corresponderle.</p>
+
+          <p>20. ¿Necesita Ayuda? Para ayuda con la Aplicación por favor envíe un correo electrónico a portaldepagos@aexp.com</p>
+        </div>
+      </div>
+
+      <div class="flow-screen-footer">
+        <button type="button" class="btn-amex-secondary" (click)="onReject()">Rechazar</button>
+        <button type="button" class="btn-amex-primary" (click)="onAccept()">Aceptar</button>
+      </div>
+    </section>
+  </div>
+</main>

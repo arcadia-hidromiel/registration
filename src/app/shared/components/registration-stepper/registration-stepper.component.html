@@ -1,0 +1,17 @@
+<div class="modal-stepper" role="navigation" aria-label="Progreso de registro">
+  @for (step of steps; track step.number) {
+    <div
+      class="m-step"
+      [class.done]="step.number < currentStep()"
+      [class.active]="step.number === currentStep()">
+      <span class="m-step-dot">
+        @if (step.number < currentStep()) {
+          &#10003;
+        } @else {
+          {{ step.number }}
+        }
+      </span>
+      <span class="m-step-label">{{ step.label }}</span>
+    </div>
+  }
+</div>

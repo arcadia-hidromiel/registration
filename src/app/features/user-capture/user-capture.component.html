@@ -1,0 +1,142 @@
+<main class="cards-main">
+  <div class="flow-screen-wrapper">
+    <div class="cards-page-header">
+      <div>
+        <h1 id="pageTitle">Registro de Usuario</h1>
+        <p id="pageSubtitle">Selecciona el tipo de cuenta y captura los datos requeridos para tu registro.</p>
+      </div>
+    </div>
+
+    <section class="flow-screen-card" aria-labelledby="pageTitle">
+      <app-registration-stepper [currentStep]="3" />
+
+      <form (submit)="onNext($event)" novalidate>
+        <div class="flow-screen-body">
+
+          <!-- Selector de Tipo de Persona (alineado con radio-option de consumer/payments.css) -->
+          <div class="person-radio-bar" role="radiogroup" aria-label="Tipo de persona">
+            <label
+              class="radio-option"
+              [class.active]="captureModel().personType === 'fisica'"
+              (click)="selectPersonType('fisica')">
+              <input
+                type="radio"
+                name="personType"
+                [checked]="captureModel().personType === 'fisica'" />
+              <span>Persona Física y SBS</span>
+            </label>
+
+            <label
+              class="radio-option"
+              [class.active]="captureModel().personType === 'moral'"
+              (click)="selectPersonType('moral')">
+              <input
+                type="radio"
+                name="personType"
+                [checked]="captureModel().personType === 'moral'" />
+              <span>Persona Moral (cuentas corporativas)</span>
+            </label>
+          </div>
+
+          <!-- Campo exclusivo Persona Moral: Razón Social* -->
+          @if (captureModel().personType === 'moral') {
+            <div class="form-field">
+              <label for="companyName">Razón Social<span class="req">*</span></label>
+              <input
+                id="companyName"
+                type="text"
+                class="form-input"
+                [class.has-error]="captureForm.companyName().invalid()"
+                placeholder="Ej. Corporativo Comercial S.A. de C.V."
+                [formField]="captureForm.companyName" />
+
+              @if (captureForm.companyName().invalid()) {
+                <span class="field-hint error">
+                  {{ captureForm.companyName().errors()[0]?.message }}
+                </span>
+              } @else {
+                <span class="field-hint">Ingresa la Razón Social</span>
+              }
+            </div>
+          }
+
+          <!-- Fila 1: Nombre* (precargado) | Apellido Paterno* (precargado) | Apellido Materno -->
+          <div class="form-grid-3">
+            <div class="form-field">
+              <label for="firstName">Nombre<span class="req">*</span></label>
+              <input
+                id="firstName"
+                type="text"
+                class="form-input"
+                [formField]="captureForm.firstName" />
+            </div>
+
+            <div class="form-field">
+              <label for="paternalLastName">Apellido Paterno<span class="req">*</span></label>
+              <input
+                id="paternalLastName"
+                type="text"
+                class="form-input"
+                [formField]="captureForm.paternalLastName" />
+            </div>
+
+            <div class="form-field">
+              <label for="maternalLastName">Apellido Materno</label>
+              <input
+                id="maternalLastName"
+                type="text"
+                class="form-input"
+                placeholder="Ej. Bringas"
+                [formField]="captureForm.maternalLastName" />
+              <span class="field-hint">Ingresa el Apellido Materno (opcional)</span>
+            </div>
+          </div>
+
+          <!-- Fila 2: Teléfono* | Correo* (precargado) | Columna vacía -->
+          <div class="form-grid-3">
+            <div class="form-field">
+              <label for="phone">Teléfono<span class="req">*</span></label>
+              <input
+                id="phone"
+                type="tel"
+                class="form-input"
+                [class.has-error]="captureForm.phone().invalid()"
+                placeholder="Ej. 5512345678"
+                [formField]="captureForm.phone"
+                (input)="sanitizePhone($event)" />
+
+              @if (captureForm.phone().invalid()) {
+                <span class="field-hint error">
+                  {{ captureForm.phone().errors()[0]?.message }}
+                </span>
+              } @else {
+                <span class="field-hint">Ingresa el Teléfono a 10 dígitos</span>
+              }
+            </div>
+
+            <div class="form-field">
+              <label for="email">Correo<span class="req">*</span></label>
+              <input
+                id="email"
+                type="email"
+                class="form-input"
+                [formField]="captureForm.email" />
+            </div>
+
+            <div class="grid-spacer" aria-hidden="true"></div>
+          </div>
+
+        </div>
+
+        <div class="flow-screen-footer">
+          <button
+            type="submit"
+            class="btn-amex-primary"
+            [disabled]="!captureForm().valid()">
+            Siguiente
+          </button>
+        </div>
+      </form>
+    </section>
+  </div>
+</main>

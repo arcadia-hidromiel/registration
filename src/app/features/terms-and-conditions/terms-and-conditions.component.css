@@ -1,0 +1,50 @@
+.legal-box-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--amex-deep-blue);
+  margin-bottom: -8px;
+}
+
+.legal-scroll-box {
+  background-color: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  height: 350px;
+  overflow-y: auto;
+  padding: 18px 22px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--gray-700);
+  text-align: justify;
+}
+
+.legal-scroll-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+.legal-scroll-box::-webkit-scrollbar-track {
+  background: var(--gray-100);
+  border-radius: 4px;
+}
+
+.legal-scroll-box::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: 4px;
+}
+
+.legal-scroll-box::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-400);
+}
+
+.legal-doc-lead {
+  font-weight: 700;
+  color: var(--amex-deep-blue);
+}
+
+.legal-scroll-box p {
+  margin-bottom: 14px;
+}
+
+.legal-scroll-box p:last-child {
+  margin-bottom: 0;
+}
